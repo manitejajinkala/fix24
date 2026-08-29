@@ -1,0 +1,14 @@
+{
+  "name": "civic-fix-24h",
+  "version": "1.0.0",
+  "description": "Fix24 - 24-Hour Hyperlocal Civic Issue Redressal Platform",
+  "scripts": {
+    "dev:backend": "npm run start --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "start": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
